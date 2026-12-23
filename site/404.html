@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<script>if(location.protocol!=="file:") document.head.appendChild(document.createElement("base")).href="/"</script><title>Error 404 · 未尽书房</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/book-192.png">
+<link rel="apple-touch-icon" href="icons/book-180.png">
+<meta name="apple-mobile-web-app-title" content="未尽书房">
+<meta name="theme-color" content="#faf7ef">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header><nav><a class="brand" href="index.html"><svg width="42" height="36" viewBox="0 0 42 36" fill="none"><path d="M3 8Q14 8 21 15Q28 8 39 8V29Q28 29 21 34Q14 29 3 29ZM21 15V34" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/><path fill="var(--red)" d="M21 0Q22 5.5 28 6.5Q22 7.5 21 13Q20 7.5 14 6.5Q20 5.5 21 0"/></svg>未尽书房</a><button class="mode" aria-label="切换昼夜模式"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 13A9 9 0 1 1 11 3A7 7 0 0 0 21 13Z"/></svg></button></nav></header>
+<main class="lost">
+<div class="wall">
+<img src="assets/error-404-boss.webp" alt="ERROR 404 位面贴图撕裂，巴尔萨泽卡在毛坯承重墙里">
+<img id="demon" src="assets/error-404-boss.webp" alt="">
+</div>
+<div><div class="meta">第 404 号平行位面 · 施工中</div>
+<h1>Error <em>404</em></h1>
+<h3>大魔王巴尔萨泽卡在毛坯承重墙的空气墙里了。</h3>
+<p>外包作坊免责说明：本作坊只包砌墙。页面走丢、贴图撕裂及魔王穿墙失败，请联系上一手承包商。</p>
+<button id="feed">投喂临期烤肠</button>
+<output id="thanks"></output>
+<a class="start" href="index.html">从二手滚筒洗衣机爬回 602 室</a>
+</div>
+</main>
+<script src="reader.js"></script>
+<script>
+$('#feed').onclick = () => {
+  $('#feed').disabled = true;
+  $('#demon').style.animationPlayState = 'paused';
+  $('#thanks').value = '巴尔萨泽：“谢谢……能再来一根吗？”';
+  setTimeout(() => {
+    $('#feed').disabled = false;
+    $('#demon').style.animationPlayState = '';
+    $('#thanks').value = '烤肠吃完了。墙还在。';
+  }, 3000);
+};
+</script></body></html>

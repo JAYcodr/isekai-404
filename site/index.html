@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>未尽书房 · 异世界404</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/book-192.png">
+<link rel="apple-touch-icon" href="icons/book-180.png">
+<meta name="apple-mobile-web-app-title" content="未尽书房">
+<meta name="theme-color" content="#faf7ef">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header><nav><a class="brand" href="index.html"><svg width="42" height="36" viewBox="0 0 42 36" fill="none"><path d="M3 8Q14 8 21 15Q28 8 39 8V29Q28 29 21 34Q14 29 3 29ZM21 15V34" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/><path fill="var(--red)" d="M21 0Q22 5.5 28 6.5Q22 7.5 21 13Q20 7.5 14 6.5Q20 5.5 21 0"/></svg>未尽书房</a><i class="audit">精装门面，毛坯内胆。</i>
+<a href="#chapters">章节目录</a>
+<button class="eye" aria-pressed="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M2 12Q12 -3 22 12Q12 27 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>透视眼</button>
+<button class="mode" aria-label="切换昼夜模式"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 13A9 9 0 1 1 11 3A7 7 0 0 0 21 13Z"/></svg></button></nav></header>
+<main>
+<section class="hero">
+<a href="01.html" class="cover"><img src="404.webp" width="1536" height="1024" alt="林默端着关东煮，艾琳娜举着催债函，背后的滚筒洗衣机里有一片星空"><span class="scene" aria-hidden="true">
+<span class="light"><svg viewBox="0 0 32 20"><path d="M16 10Q0 -9 2 9Q5 21 16 13Q27 21 30 9Q32 -9 16 10M13 3L16 10L20 3" fill="#ffe0ab" stroke="#442813" stroke-width="1.6"/></svg></span>
+</span><i class="audit">光环频闪，滚筒漏星光。退货运费自理。</i></a>
+<div class="intro">
+<div class="book-heading">
+<div class="meta"><b class="status-pill">连载中</b><span class="tag">都市奇幻</span><span class="tag">喜剧</span><span class="vol">ROOM 602</span></div>
+<h1 class="comic-title"><img src="assets/title-404.webp" width="1140" height="517" alt="异世界404"></h1>
+</div>
+<div class="blurb">
+<p class="lead">前勇者林默，如今在便利店上夜班。</p>
+<p>当年能封住魔王嘴的绝技，如今用来给临期关东煮封口。</p>
+<p class="hook">直到某天，出租屋的马桶里冒出一封<mark>催债函</mark>。</p>
+</div>
+<div class="actions"><a class="start" href="01.html">开始阅读 <span>→</span></a>
+<button id="toy" aria-haspopup="dialog" aria-label="二手滚筒洗衣机 限重120斤"><svg width="29" height="33" viewBox="0 0 30 34" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="26" height="30" rx="3"/><path d="M2 10h26M6 6h6m9 0h3"/><circle cx="15" cy="21" r="7"/><path d="M8 21q4-3 7 0t7 0"/></svg><span>限重120斤</span></button></div>
+</div></section>
+
+<section class="room" aria-label="602 室">
+<div class="ledger">
+<div><h2>602 室生存账本</h2><i class="audit">账面有钱，扣完房租再看。</i></div>
+<div>现实余额<strong id="balance"></strong></div>
+<div>距交房租（<span id="rent"></span>）<strong id="days"></strong></div>
+<div>天界烂账 · 已核减 <span id="reduced"></span><strong id="debt"></strong></div>
+</div>
+<h3 class="album">602 室住户卡 <small>点击翻面查看门禁登记表</small></h3>
+<div class="cards"></div>
+<output id="power" hidden></output>
+<template id="linmo"><strong>防切片铁律</strong><p>出去赚钱，交房租，防切片。</p><div id="rentDue"></div><small>[外包作坊贴图未渲染 · 随连载解锁]</small></template>
+<template id="elena">
+<div class="controls"><button id="charge">应急充电</button><button id="radish" hidden>塞白萝卜</button></div>
+<output id="exhaust"></output></template>
+<template id="celestine"><div class="controls"><button id="tear">撕下创可贴</button></div><output id="spell"></output></template>
+<template id="livia">
+<div class="controls"><button id="minus" aria-label="降温">−</button><output id="temp"></output><button id="plus" aria-label="升温">+</button></div>
+<output id="warning"></output></template>
+</section>
+<section id="chapters"><h2>章节目录 <small></small></h2><div id="list"></div>
+<noscript><a href="01.html">第一章 临期关东煮与马桶红头文件</a></noscript>
+</section>
+</main>
+<footer>未尽书房　 /　 AI 辅助创作 <i class="audit">五手转包产物，未接入天界审计主库。</i><a class="build" href="404.html">Build 404.0-外包版</a></footer>
+<dialog aria-labelledby="washTitle">
+<button id="close" aria-label="关闭">×</button>
+<h3 id="washTitle">二手滚筒洗衣机</h3>
+<div class="machine">
+<button id="lid">拍打顶盖</button>
+<img src="assets/washer-normal.webp" alt="限重120斤的旧滚筒洗衣机"><output id="screen">15:00</output>
+<div class="drum"></div>
+</div>
+<div class="scale"><select id="person" aria-label="试装角色"><option>林默</option><option>艾富贵</option></select><output id="weight"></output></div>
+<div id="items"></div>
+<button class="start" id="wash">快洗 15 分钟</button>
+<output id="result"></output>
+</dialog>
+<script src="reader.js"></script><script src="book-data.js"></script><script src="room.js"></script></body></html>
